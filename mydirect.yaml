@@ -25,6 +25,8 @@ payload:
   - SRC-IP-CIDR,192.168.0.240/28 #公司防蹭网IP段
   - SRC-IP-CIDR,192.168.0.8/32 #公司Oray蒲公英
   - DOMAIN-SUFFIX,selectgroup.click #OUO订阅直连
+  - DOMAIN-SUFFIX,toshiba-asdf.com #WD服务器
+  - DOMAIN-SUFFIX,wd-blue.com #WD订阅
   - IP-CIDR,52.115.102.32/32 #Microsoft Team
   - IP-CIDR,155.102.175.136/16 #淘宝
   - IP-CIDR,47.246.99.131/16 #淘宝
