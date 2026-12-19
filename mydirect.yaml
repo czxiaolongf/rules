@@ -16,8 +16,8 @@ payload:
   - DOMAIN-SUFFIX,cpolar.com
   - PROCESS-NAME,cpolar
   - DOMAIN-SUFFIX,dbankcloud.com
-#  - PROCESS-NAME,tailscaled
-#  - DOMAIN-KEYWORD,tailscale
+  - PROCESS-NAME,tailscaled
+  - DOMAIN-KEYWORD,tailscale
   - DOMAIN-SUFFIX,xiaolongf.xiaolongf.workers.dev #cloudflare订阅
   - DOMAIN-SUFFIX,click.mz.simba.taobao.com
   - DOMAIN-SUFFIX,mclick.simba.taobao.com
